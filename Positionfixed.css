@@ -1,0 +1,23 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f4f4f4; /* Define o fundo claro */
+    text-align: center; /* Centraliza o conteúdo */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+    height: 2000px; /* Aumenta a altura da página para permitir rolagem */
+}
+
+/* Estilo do bloco com position: fixed */
+.fixed-box {
+    width: 250px; /* Define a largura do bloco */
+    height: 150px; /* Define a altura do bloco */
+    background-color: #FF5733; /* Define a cor de fundo do bloco */
+    color: white; /* Define a cor do texto como branco */
+    position: fixed; /* Define o posicionamento fixo em relação à janela do navegador */
+    top: 20px; /* Posiciona a caixa 20px abaixo do topo da janela */
+    right: 20px; /* Posiciona a caixa 20px à esquerda da borda direita da janela */
+    padding: 20px; /* Define o padding interno da caixa */
+    box-sizing: border-box; /* Inclui o padding no cálculo do tamanho total */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adiciona uma sombra suave ao redor da caixa */
+}

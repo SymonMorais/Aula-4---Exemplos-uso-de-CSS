@@ -1,0 +1,44 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f4f4f4; /* Define o fundo claro */
+    text-align: center; /* Centraliza o conteúdo */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+    height: 100vh; /* Define a altura da página como 100% da altura da janela */
+    display: flex; /* Usa flexbox para centralizar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+/* Estilo do botão */
+button {
+    padding: 15px 30px; /* Define o padding interno do botão */
+    background-color: #FF5733; /* Cor de fundo do botão */
+    color: white; /* Cor do texto */
+    border: none; /* Remove a borda padrão */
+    border-radius: 5px; /* Arredonda os cantos do botão */
+    cursor: pointer; /* Define o cursor como uma mãozinha */
+    font-size: 16px; /* Tamanho da fonte */
+    animation-name: moveButton; /* Nome da animação */
+    animation-duration: 3s; /* Define a duração da animação */
+    animation-timing-function: ease-in-out; /* Define a função de tempo (transições suaves) */
+    animation-iteration-count: infinite; /* Faz a animação se repetir infinitamente */
+    animation-direction: alternate; /* Alterna a direção da animação (vai e volta) */
+}
+
+/* Definindo os keyframes para a animação */
+@keyframes moveButton {
+    0% {
+        transform: translateX(0); /* Começa na posição original */
+        background-color: #FF5733; /* Cor original do botão */
+    }
+    50% {
+        transform: translateX(200px); /* Move o botão 200px à direita */
+        background-color: #33CFFF; /* Muda a cor do botão */
+    }
+    100% {
+        transform: translateX(0); /* Volta à posição original */
+        background-color: #FF5733; /* Volta à cor original do botão */
+    }
+}

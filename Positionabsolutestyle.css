@@ -1,0 +1,32 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f4f4f4; /* Define o fundo claro */
+    text-align: center; /* Centraliza o conteúdo */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+    height: 100vh; /* Define a altura da página como 100% da altura da janela de visualização */
+}
+
+/* Estilo do contêiner pai (necessário para que o posicionamento absoluto funcione corretamente) */
+.container {
+    position: relative; /* Define o contêiner como posicionado relativamente */
+    width: 500px; /* Define a largura do contêiner */
+    height: 300px; /* Define a altura do contêiner */
+    margin: 50px auto; /* Define uma margem de 50px em cima e embaixo, centralizando o contêiner */
+    background-color: #e0e0e0; /* Define o fundo do contêiner */
+    padding: 20px; /* Adiciona um padding dentro do contêiner */
+}
+
+/* Estilo do elemento com position: absolute */
+.box {
+    width: 200px; /* Define a largura da caixa */
+    height: 100px; /* Define a altura da caixa */
+    background-color: #FF5733; /* Define a cor de fundo da caixa */
+    color: white; /* Define a cor do texto como branco */
+    position: absolute; /* Define o posicionamento absoluto */
+    top: 30px; /* Posiciona a caixa 30px abaixo do topo do contêiner */
+    left: 50px; /* Posiciona a caixa 50px à direita da borda esquerda do contêiner */
+    padding: 10px; /* Define o padding interno da caixa */
+    box-sizing: border-box; /* Inclui o padding no cálculo do tamanho total */
+}

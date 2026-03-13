@@ -1,0 +1,33 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f4f4f4; /* Define o fundo claro */
+    text-align: center; /* Centraliza o conteúdo */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+}
+
+/* Estilo do primeiro bloco */
+.box1 {
+    width: 300px; /* Define a largura do bloco */
+    height: 150px; /* Define a altura do bloco */
+    margin: 20px auto; /* Define uma margem de 20px em cima e embaixo, centralizando a caixa */
+    background-color: #FF5733; /* Define a cor de fundo do bloco */
+    color: white; /* Define a cor do texto como branco */
+    padding: 20px; /* Define o padding interno */
+    box-sizing: border-box; /* Inclui o padding no cálculo do tamanho total */
+    position: relative; /* Define o posicionamento relativo */
+    top: 20px; /* Desloca a caixa 20px para baixo em relação à sua posição original */
+    left: 30px; /* Desloca a caixa 30px para a direita em relação à sua posição original */
+}
+
+/* Estilo do segundo bloco */
+.box2 {
+    width: 300px; /* Define a largura do segundo bloco */
+    height: 150px; /* Define a altura do segundo bloco */
+    margin: 20px auto; /* Define uma margem de 20px em cima e embaixo, centralizando a caixa */
+    background-color: #33CFFF; /* Define a cor de fundo do segundo bloco */
+    color: white; /* Define a cor do texto como branco */
+    padding: 20px; /* Define o padding interno */
+    box-sizing: border-box; /* Inclui o padding no cálculo do tamanho total */
+}

@@ -1,0 +1,30 @@
+/* Definindo o estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Estabelece a fonte padrão para a página */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+}
+
+/* Estilo de um elemento com a classe .box */
+.box {
+    width: 200px; /* Define a largura do conteúdo da caixa */
+    height: 150px; /* Define a altura do conteúdo da caixa */
+    
+    /* O padding é o espaço entre o conteúdo e a borda */
+    padding: 100px; /* Define o padding em todos os lados da caixa (top, right, bottom, left) */
+    
+    /* A border é a linha que fica ao redor da caixa */
+    border: 20px solid #d40a0a; /* Define uma borda de 5px de largura e cor cinza escuro */
+    
+    /* O margin é o espaço fora da borda da caixa */
+    margin: 50px; /* Define o espaço de 30px ao redor da caixa (top, right, bottom, left) */
+}
+
+/* Estilo para o texto dentro da caixa */
+.box p {
+    margin: 0; /* Remove a margem padrão de parágrafos */
+    padding: 0; /* Remove o padding do parágrafo */
+    color: #fff; /* Define a cor do texto como branco */
+    background-color: #a50606; /* Define o fundo do texto como cinza escuro */
+    text-align: center; /* Alinha o texto ao centro */
+}

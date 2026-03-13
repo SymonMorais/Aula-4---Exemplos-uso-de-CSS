@@ -1,0 +1,31 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f4f4f4; /* Define o fundo claro */
+    text-align: center; /* Centraliza o conteúdo */
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0; /* Remove o padding padrão do body */
+    height: 100vh; /* Define a altura da página como 100% da altura da janela */
+    display: flex; /* Usa flexbox para centralizar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+/* Estilo base do botão */
+button {
+    padding: 15px 30px; /* Define o padding interno do botão (15px em cima e embaixo, 30px nas laterais) */
+    background-color: #FF5733; /* Define a cor de fundo do botão */
+    color: white; /* Define a cor do texto como branco */
+    border: none; /* Remove a borda padrão do botão */
+    border-radius: 5px; /* Arredonda os cantos do botão */
+    cursor: pointer; /* Define o cursor como uma mão, indicando que o botão é clicável */
+    font-size: 16px; /* Define o tamanho da fonte do botão */
+    font-weight: bold; /* Torna o texto do botão em negrito */
+    text-transform: uppercase; /* Transforma o texto para letras maiúsculas */
+    transition: background-color 0.3s ease; /* Define a transição suave para a cor de fundo ao passar o mouse */
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+button:hover {
+    background-color: #33CFFF; /* Muda a cor de fundo ao passar o mouse */
+}

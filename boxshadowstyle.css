@@ -1,0 +1,29 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte padrão da página */
+    background-color: #af3ba7; /* Define o fundo claro da página */
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+/* Estilo para a caixa com sombra */
+.box {
+    width: 400px; /* Define a largura da caixa */
+    height: 300px; /* Define a altura da caixa */
+    margin: 50px auto; /* Define uma margem de 50px em cima e embaixo, centralizando a caixa */
+    padding: 50px; /* Adiciona um padding de 20px ao redor do conteúdo */
+    background-color: #a32358; /* Define o fundo da caixa como branco */
+    border-radius: 20px; /* Arredonda os cantos da caixa */
+    
+    /* Aplicando múltiplas sombras */
+    box-shadow: 
+        50px 50px 30px rgba(210, 15, 15, 0.2), /* Sombra suave, deslocamento de 5px, desfoque de 10px e cor preta sem opacidade */
+        10px 10px 15px rgba(31, 24, 129, 0.15), /* Outra sombra mais suave no lado oposto, com menos opacidade */
+        0px 4px 8px rgba(0, 0, 0, 0.3); /* Sombra adicional com deslocamento vertical, mais nítida */
+}
+
+/* Estilo do texto dentro da caixa */
+.box p {
+    font-size: 60px; /* Define o tamanho da fonte */
+    color: #a52121; /* Define a cor do texto */
+    margin: 0; /* Remove qualquer margem do parágrafo */
+}

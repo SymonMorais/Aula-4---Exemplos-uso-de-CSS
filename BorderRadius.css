@@ -1,0 +1,30 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f9f9f9; /* Define um fundo claro */
+    text-align: center; /* Centraliza o conteúdo da página */
+}
+
+/* Estilo para a caixa com bordas personalizadas */
+.box {
+    width: 300px; /* Define a largura da caixa */
+    height: 200px; /* Define a altura da caixa */
+    margin: 20px auto; /* Define uma margem de 20px em cima e embaixo, centralizando a caixa */
+    padding: 20px; /* Adiciona um padding de 20px ao redor do conteúdo */
+    
+    /* Definindo bordas personalizadas */
+    border-top: 55px solid hwb(0 20% 0%); /* Borda superior com 5px de espessura, cor laranja */
+    border-right: 5px dashed #1F7D53; /* Borda direita com 3px de espessura, estilo tracejado e cor azul */
+    border-bottom: 10px dotted #6A1B9A; /* Borda inferior com 8px de espessura, estilo pontilhado e cor roxa */
+    border-left: 10px double #4CAF50; /* Borda esquerda com 4px de espessura, estilo duplo e cor verde */
+    
+    /* Aplicando bordas arredondadas */
+    border-radius: 35px; /* Arredonda todos os cantos da caixa com um raio de 15px */
+}
+
+/* Estilo do texto dentro da caixa */
+.box p {
+    font-size: 18px; /* Define o tamanho da fonte do texto */
+    color: #3814d8; /* Define a cor do texto */
+    margin: 0; /* Remove qualquer margem do parágrafo */
+}

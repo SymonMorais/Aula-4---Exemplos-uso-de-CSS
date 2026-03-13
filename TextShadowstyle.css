@@ -1,0 +1,27 @@
+/* Estilo para o corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Estabelece a fonte padrão da página */
+    background-color: #f4f4f4; /* Define uma cor de fundo clara para a página */
+    text-align: center; /* Centraliza o texto na página */
+}
+
+/* Estilo para o título com sombra */
+h1 {
+    font-size: 48px; /* Define o tamanho da fonte do título */
+    color: #333; /* Define a cor do texto do título como cinza escuro */
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2); /* Aplica uma sombra ao texto */
+}
+
+/* Estilo para o subtítulo com sombra mais intensa */
+h2 {
+    font-size: 36px; /* Define o tamanho da fonte do subtítulo */
+    color: #444; /* Define a cor do texto do subtítulo */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Aplica uma sombra mais suave e intensa */
+}
+
+/* Estilo para um parágrafo com sombra diferente */
+p {
+    font-size: 20px; /* Define o tamanho da fonte para o parágrafo */
+    color: #555; /* Define a cor do texto do parágrafo */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1); /* Aplica uma sombra leve e discreta */
+}
